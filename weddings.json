@@ -208,6 +208,367 @@
   ]
  },
  {
+  "id": "2026-11-25-weiss",
+  "title": "Weiss Wedding",
+  "date": "2026-11-25",
+  "performers": [
+   "Shloime Daskal",
+   "The Shira Choir",
+   "Yanky Briskman Production"
+  ],
+  "tracks": [
+   {
+    "n": 1,
+    "name": "Kabolas Ponim 1",
+    "file": "audio/2026-11-25-weiss/01.m4a",
+    "kind": "song",
+    "duration": 291.3,
+    "bytes": 3579008
+   },
+   {
+    "n": 2,
+    "name": "Kabolas Ponim 2",
+    "file": "audio/2026-11-25-weiss/02.m4a",
+    "kind": "song",
+    "duration": 55.9,
+    "bytes": 686410
+   },
+   {
+    "n": 3,
+    "name": "Kabolas Ponim 3",
+    "file": "audio/2026-11-25-weiss/03.m4a",
+    "kind": "song",
+    "duration": 145.5,
+    "bytes": 1786209
+   },
+   {
+    "n": 4,
+    "name": "Kabolas Ponim 4",
+    "file": "audio/2026-11-25-weiss/04.m4a",
+    "kind": "song",
+    "duration": 602.3,
+    "bytes": 7394834
+   },
+   {
+    "n": 5,
+    "name": "Kabolas Ponim 5",
+    "file": "audio/2026-11-25-weiss/05.m4a",
+    "kind": "song",
+    "duration": 386.9,
+    "bytes": 4752207
+   },
+   {
+    "n": 6,
+    "name": "Chupa 1",
+    "file": "audio/2026-11-25-weiss/06.m4a",
+    "kind": "song",
+    "duration": 493.2,
+    "bytes": 6048219
+   },
+   {
+    "n": 7,
+    "name": "Chupa 2",
+    "file": "audio/2026-11-25-weiss/07.m4a",
+    "kind": "song",
+    "duration": 397.3,
+    "bytes": 4868703
+   },
+   {
+    "n": 8,
+    "name": "Chupa 3",
+    "file": "audio/2026-11-25-weiss/08.m4a",
+    "kind": "song",
+    "duration": 321.4,
+    "bytes": 3977599
+   },
+   {
+    "n": 9,
+    "name": "Chupa 4",
+    "file": "audio/2026-11-25-weiss/09.m4a",
+    "kind": "song",
+    "duration": 131.0,
+    "bytes": 1643141
+   },
+   {
+    "n": 10,
+    "name": "Rebbes 1",
+    "file": "audio/2026-11-25-weiss/10.m4a",
+    "kind": "song",
+    "duration": 204.8,
+    "bytes": 2556722
+   },
+   {
+    "n": 11,
+    "name": "Dinner 1",
+    "file": "audio/2026-11-25-weiss/11.m4a",
+    "kind": "song",
+    "duration": 454.3,
+    "bytes": 5585503
+   },
+   {
+    "n": 12,
+    "name": "Dinner 2",
+    "file": "audio/2026-11-25-weiss/12.m4a",
+    "kind": "song",
+    "duration": 160.9,
+    "bytes": 1972521
+   },
+   {
+    "n": 13,
+    "name": "Dinner 3",
+    "file": "audio/2026-11-25-weiss/13.m4a",
+    "kind": "song",
+    "duration": 852.4,
+    "bytes": 10550366
+   },
+   {
+    "n": 14,
+    "name": "Dinner 4",
+    "file": "audio/2026-11-25-weiss/14.m4a",
+    "kind": "song",
+    "duration": 630.9,
+    "bytes": 7776383
+   },
+   {
+    "n": 15,
+    "name": "Dinner 5",
+    "file": "audio/2026-11-25-weiss/15.m4a",
+    "kind": "song",
+    "duration": 271.6,
+    "bytes": 3337983
+   },
+   {
+    "n": 16,
+    "name": "Dinner 6",
+    "file": "audio/2026-11-25-weiss/16.m4a",
+    "kind": "song",
+    "duration": 449.9,
+    "bytes": 5503677
+   },
+   {
+    "n": 17,
+    "name": "Dinner 7",
+    "file": "audio/2026-11-25-weiss/17.m4a",
+    "kind": "song",
+    "duration": 362.7,
+    "bytes": 4456916
+   },
+   {
+    "n": 18,
+    "name": "Dinner 8",
+    "file": "audio/2026-11-25-weiss/18.m4a",
+    "kind": "song",
+    "duration": 231.7,
+    "bytes": 2855379
+   },
+   {
+    "n": 19,
+    "name": "1st Dance 1",
+    "file": "audio/2026-11-25-weiss/19.m4a",
+    "kind": "song",
+    "duration": 793.1,
+    "bytes": 9839825
+   },
+   {
+    "n": 20,
+    "name": "1st Dance 2",
+    "file": "audio/2026-11-25-weiss/20.m4a",
+    "kind": "song",
+    "duration": 993.9,
+    "bytes": 12335634
+   },
+   {
+    "n": 21,
+    "name": "Rebbes 1",
+    "file": "audio/2026-11-25-weiss/21.m4a",
+    "kind": "song",
+    "duration": 152.2,
+    "bytes": 1882419
+   },
+   {
+    "n": 22,
+    "name": "Rebbes 2",
+    "file": "audio/2026-11-25-weiss/22.m4a",
+    "kind": "song",
+    "duration": 29.8,
+    "bytes": 369871
+   },
+   {
+    "n": 23,
+    "name": "Pre 2nd Dance",
+    "file": "audio/2026-11-25-weiss/23.m4a",
+    "kind": "song",
+    "duration": 443.5,
+    "bytes": 5453779
+   },
+   {
+    "n": 24,
+    "name": "2nd Dance 1",
+    "file": "audio/2026-11-25-weiss/24.m4a",
+    "kind": "song",
+    "duration": 540.2,
+    "bytes": 6647293
+   },
+   {
+    "n": 25,
+    "name": "2nd Dance 2",
+    "file": "audio/2026-11-25-weiss/25.m4a",
+    "kind": "song",
+    "duration": 870.2,
+    "bytes": 10705076
+   },
+   {
+    "n": 26,
+    "name": "2nd Dance 3",
+    "file": "audio/2026-11-25-weiss/26.m4a",
+    "kind": "song",
+    "duration": 423.7,
+    "bytes": 5207737
+   },
+   {
+    "n": 27,
+    "name": "2nd Dance 4",
+    "file": "audio/2026-11-25-weiss/27.m4a",
+    "kind": "song",
+    "duration": 433.4,
+    "bytes": 5329468
+   },
+   {
+    "n": 28,
+    "name": "2nd Dance 5",
+    "file": "audio/2026-11-25-weiss/28.m4a",
+    "kind": "song",
+    "duration": 333.6,
+    "bytes": 4103124
+   },
+   {
+    "n": 29,
+    "name": "2nd Dance 6",
+    "file": "audio/2026-11-25-weiss/29.m4a",
+    "kind": "song",
+    "duration": 530.0,
+    "bytes": 6549847
+   },
+   {
+    "n": 30,
+    "name": "Debka",
+    "file": "audio/2026-11-25-weiss/30.m4a",
+    "kind": "song",
+    "duration": 91.0,
+    "bytes": 1117319
+   }
+  ]
+ },
+ {
+  "id": "2026-11-22-wedding",
+  "title": "Wedding",
+  "date": "2026-11-22",
+  "performers": [
+   "Shea Berko",
+   "Moty Ilowitz",
+   "The Shira Choir",
+   "Avrumy Berko Production"
+  ],
+  "tracks": [
+   {
+    "n": 1,
+    "name": "Chuppah 1",
+    "file": "audio/2026-11-22-wedding/01.m4a",
+    "kind": "song",
+    "duration": 1544.2,
+    "bytes": 19018341
+   },
+   {
+    "n": 2,
+    "name": "Meal 1",
+    "file": "audio/2026-11-22-wedding/02.m4a",
+    "kind": "song",
+    "duration": 164.0,
+    "bytes": 2013180
+   },
+   {
+    "n": 3,
+    "name": "Meal 2",
+    "file": "audio/2026-11-22-wedding/03.m4a",
+    "kind": "song",
+    "duration": 500.6,
+    "bytes": 6183279
+   },
+   {
+    "n": 4,
+    "name": "Meal 3",
+    "file": "audio/2026-11-22-wedding/04.m4a",
+    "kind": "song",
+    "duration": 438.2,
+    "bytes": 5432803
+   },
+   {
+    "n": 5,
+    "name": "Meal 4",
+    "file": "audio/2026-11-22-wedding/05.m4a",
+    "kind": "song",
+    "duration": 396.0,
+    "bytes": 4959361
+   },
+   {
+    "n": 6,
+    "name": "Pre Dancing",
+    "file": "audio/2026-11-22-wedding/06.m4a",
+    "kind": "song",
+    "duration": 405.4,
+    "bytes": 5177765
+   },
+   {
+    "n": 7,
+    "name": "Dancing 1",
+    "file": "audio/2026-11-22-wedding/07.m4a",
+    "kind": "song",
+    "duration": 1149.5,
+    "bytes": 14443547
+   },
+   {
+    "n": 8,
+    "name": "Dancing 2",
+    "file": "audio/2026-11-22-wedding/08.m4a",
+    "kind": "song",
+    "duration": 1162.8,
+    "bytes": 14654749
+   },
+   {
+    "n": 9,
+    "name": "Dancing 3",
+    "file": "audio/2026-11-22-wedding/09.m4a",
+    "kind": "song",
+    "duration": 760.3,
+    "bytes": 9597782
+   },
+   {
+    "n": 10,
+    "name": "Hora 1",
+    "file": "audio/2026-11-22-wedding/10.m4a",
+    "kind": "song",
+    "duration": 870.6,
+    "bytes": 10883228
+   },
+   {
+    "n": 11,
+    "name": "Hora 2",
+    "file": "audio/2026-11-22-wedding/11.m4a",
+    "kind": "song",
+    "duration": 547.6,
+    "bytes": 6849045
+   },
+   {
+    "n": 12,
+    "name": "Hora 3",
+    "file": "audio/2026-11-22-wedding/12.m4a",
+    "kind": "song",
+    "duration": 681.2,
+    "bytes": 8512550
+   }
+  ]
+ },
+ {
   "id": "2026-11-21-mesivta-meor-yosef",
   "title": "Mesivta Meor Yosef",
   "date": "2026-11-21",
