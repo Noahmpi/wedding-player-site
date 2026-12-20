@@ -1,0 +1,989 @@
+[
+ {
+  "id": "2026-12-01-chesed",
+  "title": "Chesed",
+  "date": "2026-12-01",
+  "performers": [
+   "Hershy Weinberger",
+   "Meilech Braunstein",
+   "Yiddish Nachas",
+   "Yonasan Schwartz",
+   "Velvy Feldman",
+   "Yedidim Choir",
+   "Shea Kaller Band"
+  ],
+  "tracks": [
+   {
+    "n": 1,
+    "name": "Speech 1",
+    "file": "audio/2026-12-01-chesed/01.m4a",
+    "kind": "speech",
+    "duration": 602.3,
+    "bytes": 7383592
+   },
+   {
+    "n": 2,
+    "name": "Yedidim Medley",
+    "file": "audio/2026-12-01-chesed/02.m4a",
+    "kind": "song",
+    "duration": 323.1,
+    "bytes": 3985764
+   },
+   {
+    "n": 3,
+    "name": "Yiddish Nachas 1",
+    "file": "audio/2026-12-01-chesed/03.m4a",
+    "kind": "song",
+    "duration": 320.6,
+    "bytes": 3957560
+   },
+   {
+    "n": 4,
+    "name": "Yiddish Nachas 2",
+    "file": "audio/2026-12-01-chesed/04.m4a",
+    "kind": "song",
+    "duration": 337.0,
+    "bytes": 4145452
+   },
+   {
+    "n": 5,
+    "name": "Yiddish Nachas 3",
+    "file": "audio/2026-12-01-chesed/05.m4a",
+    "kind": "song",
+    "duration": 346.3,
+    "bytes": 4255595
+   },
+   {
+    "n": 6,
+    "name": "Yiddish Nachas 4",
+    "file": "audio/2026-12-01-chesed/06.m4a",
+    "kind": "song",
+    "duration": 478.7,
+    "bytes": 5898755
+   },
+   {
+    "n": 7,
+    "name": "Speech 2",
+    "file": "audio/2026-12-01-chesed/07.m4a",
+    "kind": "speech",
+    "duration": 115.0,
+    "bytes": 1436652
+   },
+   {
+    "n": 8,
+    "name": "Hershy Weinberger 1",
+    "file": "audio/2026-12-01-chesed/08.m4a",
+    "kind": "song",
+    "duration": 354.6,
+    "bytes": 4363089
+   },
+   {
+    "n": 9,
+    "name": "Hershy Weinberger 2",
+    "file": "audio/2026-12-01-chesed/09.m4a",
+    "kind": "song",
+    "duration": 268.8,
+    "bytes": 3326371
+   },
+   {
+    "n": 10,
+    "name": "Hershy Weinberger 3",
+    "file": "audio/2026-12-01-chesed/10.m4a",
+    "kind": "song",
+    "duration": 427.2,
+    "bytes": 5268378
+   },
+   {
+    "n": 11,
+    "name": "Hershy Weinberger 4",
+    "file": "audio/2026-12-01-chesed/11.m4a",
+    "kind": "song",
+    "duration": 665.4,
+    "bytes": 8214113
+   },
+   {
+    "n": 12,
+    "name": "Speech 3",
+    "file": "audio/2026-12-01-chesed/12.m4a",
+    "kind": "speech",
+    "duration": 308.8,
+    "bytes": 3822058
+   },
+   {
+    "n": 13,
+    "name": "Meilech Braunstein 1",
+    "file": "audio/2026-12-01-chesed/13.m4a",
+    "kind": "song",
+    "duration": 316.6,
+    "bytes": 3886437
+   },
+   {
+    "n": 14,
+    "name": "Meilech Braunstein 2",
+    "file": "audio/2026-12-01-chesed/14.m4a",
+    "kind": "song",
+    "duration": 337.8,
+    "bytes": 4166620
+   },
+   {
+    "n": 15,
+    "name": "Meilech & Yiddish Nachas",
+    "file": "audio/2026-12-01-chesed/15.m4a",
+    "kind": "song",
+    "duration": 316.2,
+    "bytes": 3899139
+   },
+   {
+    "n": 16,
+    "name": "Meilech Braunstein 3",
+    "file": "audio/2026-12-01-chesed/16.m4a",
+    "kind": "song",
+    "duration": 476.8,
+    "bytes": 5871682
+   },
+   {
+    "n": 17,
+    "name": "Meilech Braunstein 4",
+    "file": "audio/2026-12-01-chesed/17.m4a",
+    "kind": "song",
+    "duration": 149.7,
+    "bytes": 1842481
+   },
+   {
+    "n": 18,
+    "name": "Speech 4",
+    "file": "audio/2026-12-01-chesed/18.m4a",
+    "kind": "speech",
+    "duration": 1865.5,
+    "bytes": 22728980
+   },
+   {
+    "n": 19,
+    "name": "Yonasan Schwartz 1",
+    "file": "audio/2026-12-01-chesed/19.m4a",
+    "kind": "song",
+    "duration": 160.1,
+    "bytes": 1980912
+   },
+   {
+    "n": 20,
+    "name": "Hershy & Yonasan Schwartz",
+    "file": "audio/2026-12-01-chesed/20.m4a",
+    "kind": "song",
+    "duration": 507.5,
+    "bytes": 6271667
+   },
+   {
+    "n": 21,
+    "name": "Hershy & Meilech",
+    "file": "audio/2026-12-01-chesed/21.m4a",
+    "kind": "song",
+    "duration": 600.1,
+    "bytes": 7386146
+   },
+   {
+    "n": 22,
+    "name": "Speech 5",
+    "file": "audio/2026-12-01-chesed/22.m4a",
+    "kind": "speech",
+    "duration": 672.6,
+    "bytes": 8350051
+   },
+   {
+    "n": 23,
+    "name": "All Stars",
+    "file": "audio/2026-12-01-chesed/23.m4a",
+    "kind": "song",
+    "duration": 784.7,
+    "bytes": 9648317
+   },
+   {
+    "n": 24,
+    "name": "Finale",
+    "file": "audio/2026-12-01-chesed/24.m4a",
+    "kind": "song",
+    "duration": 491.0,
+    "bytes": 6057295
+   }
+  ]
+ },
+ {
+  "id": "2026-11-21-mesivta-meor-yosef",
+  "title": "Mesivta Meor Yosef",
+  "date": "2026-11-21",
+  "performers": [
+   "Kalmey Schwartz",
+   "Avrumi Cohn Production"
+  ],
+  "tracks": [
+   {
+    "n": 1,
+    "name": "Meal 1",
+    "file": "audio/2026-11-21-mesivta-meor-yosef/01.m4a",
+    "kind": "song",
+    "duration": 744.0,
+    "bytes": 9205656
+   },
+   {
+    "n": 2,
+    "name": "Meal 2",
+    "file": "audio/2026-11-21-mesivta-meor-yosef/02.m4a",
+    "kind": "song",
+    "duration": 466.9,
+    "bytes": 5909508
+   },
+   {
+    "n": 3,
+    "name": "Zemiros",
+    "file": "audio/2026-11-21-mesivta-meor-yosef/03.m4a",
+    "kind": "song",
+    "duration": 448.2,
+    "bytes": 5558600
+   },
+   {
+    "n": 4,
+    "name": "Pre Dance",
+    "file": "audio/2026-11-21-mesivta-meor-yosef/04.m4a",
+    "kind": "song",
+    "duration": 967.6,
+    "bytes": 12007687
+   },
+   {
+    "n": 5,
+    "name": "Kumzitz 1",
+    "file": "audio/2026-11-21-mesivta-meor-yosef/05.m4a",
+    "kind": "song",
+    "duration": 993.6,
+    "bytes": 12455269
+   },
+   {
+    "n": 6,
+    "name": "Dancing 1",
+    "file": "audio/2026-11-21-mesivta-meor-yosef/06.m4a",
+    "kind": "song",
+    "duration": 1853.3,
+    "bytes": 23091932
+   },
+   {
+    "n": 7,
+    "name": "Kumzitz 2",
+    "file": "audio/2026-11-21-mesivta-meor-yosef/07.m4a",
+    "kind": "song",
+    "duration": 1165.9,
+    "bytes": 14470004
+   },
+   {
+    "n": 8,
+    "name": "Dancing 2",
+    "file": "audio/2026-11-21-mesivta-meor-yosef/08.m4a",
+    "kind": "song",
+    "duration": 559.4,
+    "bytes": 6961711
+   },
+   {
+    "n": 9,
+    "name": "Kumzitz 3",
+    "file": "audio/2026-11-21-mesivta-meor-yosef/09.m4a",
+    "kind": "song",
+    "duration": 846.0,
+    "bytes": 10482484
+   },
+   {
+    "n": 10,
+    "name": "Dancing 3",
+    "file": "audio/2026-11-21-mesivta-meor-yosef/10.m4a",
+    "kind": "song",
+    "duration": 745.9,
+    "bytes": 9275689
+   }
+  ]
+ },
+ {
+  "id": "2026-11-10-hoffman",
+  "title": "Hoffman Wedding",
+  "date": "2026-11-10",
+  "performers": [
+   "Levy Falkowitz",
+   "Meilech Braunstein",
+   "The Shira Choir",
+   "Yanky Briskman Production"
+  ],
+  "tracks": [
+   {
+    "n": 1,
+    "name": "Chupa 1",
+    "file": "audio/2026-11-10-hoffman/01.m4a",
+    "kind": "song",
+    "duration": 164.3,
+    "bytes": 2016795
+   },
+   {
+    "n": 2,
+    "name": "Chupa 2",
+    "file": "audio/2026-11-10-hoffman/02.m4a",
+    "kind": "song",
+    "duration": 176.7,
+    "bytes": 2168929
+   },
+   {
+    "n": 3,
+    "name": "Chupa 3",
+    "file": "audio/2026-11-10-hoffman/03.m4a",
+    "kind": "song",
+    "duration": 28.2,
+    "bytes": 346972
+   },
+   {
+    "n": 4,
+    "name": "Chupa 4",
+    "file": "audio/2026-11-10-hoffman/04.m4a",
+    "kind": "song",
+    "duration": 239.0,
+    "bytes": 2932219
+   },
+   {
+    "n": 5,
+    "name": "Chupa 5",
+    "file": "audio/2026-11-10-hoffman/05.m4a",
+    "kind": "song",
+    "duration": 285.4,
+    "bytes": 3498444
+   },
+   {
+    "n": 6,
+    "name": "Chupa 6",
+    "file": "audio/2026-11-10-hoffman/06.m4a",
+    "kind": "song",
+    "duration": 154.7,
+    "bytes": 1897598
+   },
+   {
+    "n": 7,
+    "name": "Chupa 7",
+    "file": "audio/2026-11-10-hoffman/07.m4a",
+    "kind": "song",
+    "duration": 49.9,
+    "bytes": 612432
+   },
+   {
+    "n": 8,
+    "name": "Chupa 8",
+    "file": "audio/2026-11-10-hoffman/08.m4a",
+    "kind": "song",
+    "duration": 194.1,
+    "bytes": 2381145
+   },
+   {
+    "n": 9,
+    "name": "Chupa 9",
+    "file": "audio/2026-11-10-hoffman/09.m4a",
+    "kind": "song",
+    "duration": 165.3,
+    "bytes": 2029379
+   },
+   {
+    "n": 10,
+    "name": "Chupa 10",
+    "file": "audio/2026-11-10-hoffman/10.m4a",
+    "kind": "song",
+    "duration": 153.7,
+    "bytes": 1886020
+   },
+   {
+    "n": 11,
+    "name": "Chupa 11",
+    "file": "audio/2026-11-10-hoffman/11.m4a",
+    "kind": "song",
+    "duration": 92.2,
+    "bytes": 1132147
+   },
+   {
+    "n": 12,
+    "name": "Chupa 12",
+    "file": "audio/2026-11-10-hoffman/12.m4a",
+    "kind": "song",
+    "duration": 69.7,
+    "bytes": 855775
+   },
+   {
+    "n": 13,
+    "name": "Chupa 13",
+    "file": "audio/2026-11-10-hoffman/13.m4a",
+    "kind": "song",
+    "duration": 85.1,
+    "bytes": 1044434
+   },
+   {
+    "n": 14,
+    "name": "Chupa 14",
+    "file": "audio/2026-11-10-hoffman/14.m4a",
+    "kind": "song",
+    "duration": 135.7,
+    "bytes": 1667488
+   },
+   {
+    "n": 15,
+    "name": "Chupa 15",
+    "file": "audio/2026-11-10-hoffman/15.m4a",
+    "kind": "song",
+    "duration": 337.5,
+    "bytes": 4126420
+   },
+   {
+    "n": 16,
+    "name": "Chupa 16",
+    "file": "audio/2026-11-10-hoffman/16.m4a",
+    "kind": "song",
+    "duration": 189.6,
+    "bytes": 2326392
+   },
+   {
+    "n": 17,
+    "name": "Chupa 17",
+    "file": "audio/2026-11-10-hoffman/17.m4a",
+    "kind": "song",
+    "duration": 336.6,
+    "bytes": 4228487
+   },
+   {
+    "n": 18,
+    "name": "Classical Strings 1",
+    "file": "audio/2026-11-10-hoffman/18.m4a",
+    "kind": "song",
+    "duration": 302.7,
+    "bytes": 3708382
+   },
+   {
+    "n": 19,
+    "name": "Classical Strings 2",
+    "file": "audio/2026-11-10-hoffman/19.m4a",
+    "kind": "song",
+    "duration": 459.5,
+    "bytes": 5621810
+   },
+   {
+    "n": 20,
+    "name": "Instrumental Medley",
+    "file": "audio/2026-11-10-hoffman/20.m4a",
+    "kind": "song",
+    "duration": 454.3,
+    "bytes": 5584741
+   },
+   {
+    "n": 21,
+    "name": "Yanky's Overture",
+    "file": "audio/2026-11-10-hoffman/21.m4a",
+    "kind": "song",
+    "duration": 161.5,
+    "bytes": 1980904
+   },
+   {
+    "n": 22,
+    "name": "Kolot-Mame Ruchel",
+    "file": "audio/2026-11-10-hoffman/22.m4a",
+    "kind": "song",
+    "duration": 552.7,
+    "bytes": 6782102
+   },
+   {
+    "n": 23,
+    "name": "Pen Pen",
+    "file": "audio/2026-11-10-hoffman/23.m4a",
+    "kind": "song",
+    "duration": 295.0,
+    "bytes": 3621931
+   },
+   {
+    "n": 24,
+    "name": "Al Kol Rega",
+    "file": "audio/2026-11-10-hoffman/24.m4a",
+    "kind": "song",
+    "duration": 300.9,
+    "bytes": 3694209
+   },
+   {
+    "n": 25,
+    "name": "Geroshen",
+    "file": "audio/2026-11-10-hoffman/25.m4a",
+    "kind": "song",
+    "duration": 303.9,
+    "bytes": 3738330
+   },
+   {
+    "n": 26,
+    "name": "1st Dance 1",
+    "file": "audio/2026-11-10-hoffman/26.m4a",
+    "kind": "song",
+    "duration": 404.1,
+    "bytes": 4980892
+   },
+   {
+    "n": 27,
+    "name": "1st Dance 2",
+    "file": "audio/2026-11-10-hoffman/27.m4a",
+    "kind": "song",
+    "duration": 589.1,
+    "bytes": 7324917
+   },
+   {
+    "n": 28,
+    "name": "1st Dance 3",
+    "file": "audio/2026-11-10-hoffman/28.m4a",
+    "kind": "song",
+    "duration": 329.9,
+    "bytes": 4094451
+   },
+   {
+    "n": 29,
+    "name": "1st Dance 4",
+    "file": "audio/2026-11-10-hoffman/29.m4a",
+    "kind": "song",
+    "duration": 662.0,
+    "bytes": 8217752
+   },
+   {
+    "n": 30,
+    "name": "2nd Dance 1",
+    "file": "audio/2026-11-10-hoffman/30.m4a",
+    "kind": "song",
+    "duration": 503.4,
+    "bytes": 6228288
+   },
+   {
+    "n": 31,
+    "name": "2nd Dance 2",
+    "file": "audio/2026-11-10-hoffman/31.m4a",
+    "kind": "song",
+    "duration": 345.1,
+    "bytes": 4278167
+   },
+   {
+    "n": 32,
+    "name": "2nd Dance 3",
+    "file": "audio/2026-11-10-hoffman/32.m4a",
+    "kind": "song",
+    "duration": 273.8,
+    "bytes": 3382817
+   },
+   {
+    "n": 33,
+    "name": "2nd Dance 4",
+    "file": "audio/2026-11-10-hoffman/33.m4a",
+    "kind": "song",
+    "duration": 330.1,
+    "bytes": 4085158
+   },
+   {
+    "n": 34,
+    "name": "2nd Dance 5",
+    "file": "audio/2026-11-10-hoffman/34.m4a",
+    "kind": "song",
+    "duration": 200.2,
+    "bytes": 2475922
+   },
+   {
+    "n": 35,
+    "name": "2nd Dance 6",
+    "file": "audio/2026-11-10-hoffman/35.m4a",
+    "kind": "song",
+    "duration": 387.9,
+    "bytes": 4773004
+   },
+   {
+    "n": 36,
+    "name": "2nd Dance 7",
+    "file": "audio/2026-11-10-hoffman/36.m4a",
+    "kind": "song",
+    "duration": 214.4,
+    "bytes": 2660894
+   },
+   {
+    "n": 37,
+    "name": "2nd Dance 8",
+    "file": "audio/2026-11-10-hoffman/37.m4a",
+    "kind": "song",
+    "duration": 266.0,
+    "bytes": 3308971
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-wedding",
+  "title": "Wedding",
+  "date": "2026-11-09",
+  "performers": [
+   "Chaim Brown",
+   "Nuchem Weinberger Production"
+  ],
+  "tracks": [
+   {
+    "n": 1,
+    "name": "Chuppa 1",
+    "file": "audio/2026-11-09-wedding/01.m4a",
+    "kind": "song",
+    "duration": 744.0,
+    "bytes": 9151347
+   },
+   {
+    "n": 2,
+    "name": "Chuppa 2",
+    "file": "audio/2026-11-09-wedding/02.m4a",
+    "kind": "song",
+    "duration": 592.8,
+    "bytes": 7305194
+   },
+   {
+    "n": 3,
+    "name": "Chuppa 3",
+    "file": "audio/2026-11-09-wedding/03.m4a",
+    "kind": "song",
+    "duration": 536.9,
+    "bytes": 6636942
+   },
+   {
+    "n": 4,
+    "name": "Chuppa 4",
+    "file": "audio/2026-11-09-wedding/04.m4a",
+    "kind": "song",
+    "duration": 82.3,
+    "bytes": 1038441
+   },
+   {
+    "n": 5,
+    "name": "Meal 1",
+    "file": "audio/2026-11-09-wedding/05.m4a",
+    "kind": "song",
+    "duration": 298.5,
+    "bytes": 3681171
+   },
+   {
+    "n": 6,
+    "name": "Meal 2",
+    "file": "audio/2026-11-09-wedding/06.m4a",
+    "kind": "song",
+    "duration": 770.2,
+    "bytes": 9552511
+   },
+   {
+    "n": 7,
+    "name": "Meal 3",
+    "file": "audio/2026-11-09-wedding/07.m4a",
+    "kind": "song",
+    "duration": 332.7,
+    "bytes": 4110729
+   },
+   {
+    "n": 8,
+    "name": "Pre Dance",
+    "file": "audio/2026-11-09-wedding/08.m4a",
+    "kind": "song",
+    "duration": 1240.1,
+    "bytes": 15473634
+   },
+   {
+    "n": 9,
+    "name": "First Dance 1",
+    "file": "audio/2026-11-09-wedding/09.m4a",
+    "kind": "song",
+    "duration": 818.6,
+    "bytes": 10326556
+   },
+   {
+    "n": 10,
+    "name": "First Dance 2",
+    "file": "audio/2026-11-09-wedding/10.m4a",
+    "kind": "song",
+    "duration": 1028.2,
+    "bytes": 12979087
+   },
+   {
+    "n": 11,
+    "name": "Second Dance 1",
+    "file": "audio/2026-11-09-wedding/11.m4a",
+    "kind": "song",
+    "duration": 567.7,
+    "bytes": 7067088
+   },
+   {
+    "n": 12,
+    "name": "Second Dance 2",
+    "file": "audio/2026-11-09-wedding/12.m4a",
+    "kind": "song",
+    "duration": 677.0,
+    "bytes": 8457799
+   },
+   {
+    "n": 13,
+    "name": "Second Dance 3",
+    "file": "audio/2026-11-09-wedding/13.m4a",
+    "kind": "song",
+    "duration": 868.5,
+    "bytes": 10845319
+   },
+   {
+    "n": 14,
+    "name": "Kumzitz",
+    "file": "audio/2026-11-09-wedding/14.m4a",
+    "kind": "song",
+    "duration": 410.1,
+    "bytes": 5088864
+   },
+   {
+    "n": 15,
+    "name": "Third Dance",
+    "file": "audio/2026-11-09-wedding/15.m4a",
+    "kind": "song",
+    "duration": 1199.1,
+    "bytes": 14899914
+   }
+  ]
+ },
+ {
+  "id": "2026-10-20-gluck",
+  "title": "Gluck Wedding",
+  "date": "2026-10-20",
+  "performers": [
+   "Shmaya Fischer",
+   "Meilech Braunstein",
+   "The Shira Choir",
+   "Leibish Posen Production"
+  ],
+  "tracks": [
+   {
+    "n": 1,
+    "name": "Chuppa (Feat. Meilech Braunstein & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/01.m4a",
+    "kind": "song",
+    "duration": 509.1,
+    "bytes": 6248517
+   },
+   {
+    "n": 2,
+    "name": "Instrumental",
+    "file": "audio/2026-10-20-gluck/02.m4a",
+    "kind": "song",
+    "duration": 168.7,
+    "bytes": 2085194
+   },
+   {
+    "n": 3,
+    "name": "Mechalkeil Chaim Set (Feat The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/03.m4a",
+    "kind": "song",
+    "duration": 438.0,
+    "bytes": 5387945
+   },
+   {
+    "n": 4,
+    "name": "The Meilech Braunstein Set (Feat. The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/04.m4a",
+    "kind": "song",
+    "duration": 540.0,
+    "bytes": 6652555
+   },
+   {
+    "n": 5,
+    "name": "The Meilech Braunstein Set Part 2 (Feat. The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/05.m4a",
+    "kind": "song",
+    "duration": 493.1,
+    "bytes": 6070843
+   },
+   {
+    "n": 6,
+    "name": "Ani Holech (Feat. Meilech Braunstein Smaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/06.m4a",
+    "kind": "song",
+    "duration": 363.8,
+    "bytes": 4500341
+   },
+   {
+    "n": 7,
+    "name": "Anu Avdu & Mein Kind (Feat. Meilech Braunstein Smaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/07.m4a",
+    "kind": "song",
+    "duration": 456.3,
+    "bytes": 5623826
+   },
+   {
+    "n": 8,
+    "name": "Chavivin & Veharikoisi (Feat. Meilech Braunstein Smaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/08.m4a",
+    "kind": "song",
+    "duration": 378.2,
+    "bytes": 4660599
+   },
+   {
+    "n": 9,
+    "name": "Pre Dance (Feat. Shmaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/09.m4a",
+    "kind": "song",
+    "duration": 211.9,
+    "bytes": 2645190
+   },
+   {
+    "n": 10,
+    "name": "First Dance 1 (Feat. Shmaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/10.m4a",
+    "kind": "song",
+    "duration": 582.8,
+    "bytes": 7258502
+   },
+   {
+    "n": 11,
+    "name": "First Dance 2 (Feat. Shmaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/11.m4a",
+    "kind": "song",
+    "duration": 771.8,
+    "bytes": 9599713
+   },
+   {
+    "n": 12,
+    "name": "First Dance 3 (Feat. Shmaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/12.m4a",
+    "kind": "song",
+    "duration": 731.2,
+    "bytes": 9097745
+   },
+   {
+    "n": 13,
+    "name": "Second Dance 1 (Feat. Shmaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/13.m4a",
+    "kind": "song",
+    "duration": 405.3,
+    "bytes": 5012903
+   },
+   {
+    "n": 14,
+    "name": "Second Dance 2 (Feat. Shmaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/14.m4a",
+    "kind": "song",
+    "duration": 498.8,
+    "bytes": 6201053
+   },
+   {
+    "n": 15,
+    "name": "Second Dance 3 (Feat. Shmaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/15.m4a",
+    "kind": "song",
+    "duration": 247.5,
+    "bytes": 3066989
+   },
+   {
+    "n": 16,
+    "name": "Second Dance 4 (Feat. Shmaya Fischer & The Shira Choir)",
+    "file": "audio/2026-10-20-gluck/16.m4a",
+    "kind": "song",
+    "duration": 465.0,
+    "bytes": 5766557
+   },
+   {
+    "n": 17,
+    "name": "Third Dance",
+    "file": "audio/2026-10-20-gluck/17.m4a",
+    "kind": "song",
+    "duration": 443.0,
+    "bytes": 5502874
+   }
+  ]
+ },
+ {
+  "id": "2026-10-18-wedding",
+  "title": "Wedding",
+  "date": "2026-10-18",
+  "performers": [
+   "Yerchem Weiss",
+   "Sruly Singer Production"
+  ],
+  "tracks": [
+   {
+    "n": 1,
+    "name": "Meal 1",
+    "file": "audio/2026-10-18-wedding/01.m4a",
+    "kind": "song",
+    "duration": 1482.4,
+    "bytes": 18246323
+   },
+   {
+    "n": 2,
+    "name": "Meal 2",
+    "file": "audio/2026-10-18-wedding/02.m4a",
+    "kind": "song",
+    "duration": 878.3,
+    "bytes": 10819198
+   },
+   {
+    "n": 3,
+    "name": "Pre Dance",
+    "file": "audio/2026-10-18-wedding/03.m4a",
+    "kind": "song",
+    "duration": 490.7,
+    "bytes": 6069830
+   },
+   {
+    "n": 4,
+    "name": "First Dance 1",
+    "file": "audio/2026-10-18-wedding/04.m4a",
+    "kind": "song",
+    "duration": 878.2,
+    "bytes": 10908991
+   },
+   {
+    "n": 5,
+    "name": "First Dance 2",
+    "file": "audio/2026-10-18-wedding/05.m4a",
+    "kind": "song",
+    "duration": 919.4,
+    "bytes": 11411833
+   },
+   {
+    "n": 6,
+    "name": "Second Dance 1",
+    "file": "audio/2026-10-18-wedding/06.m4a",
+    "kind": "song",
+    "duration": 716.8,
+    "bytes": 8876089
+   },
+   {
+    "n": 7,
+    "name": "Second Dance 2",
+    "file": "audio/2026-10-18-wedding/07.m4a",
+    "kind": "song",
+    "duration": 312.5,
+    "bytes": 3898935
+   },
+   {
+    "n": 8,
+    "name": "Kumzitz",
+    "file": "audio/2026-10-18-wedding/08.m4a",
+    "kind": "song",
+    "duration": 403.9,
+    "bytes": 5015655
+   },
+   {
+    "n": 9,
+    "name": "Second Dance 3",
+    "file": "audio/2026-10-18-wedding/09.m4a",
+    "kind": "song",
+    "duration": 606.8,
+    "bytes": 7513708
+   },
+   {
+    "n": 10,
+    "name": "Second Dance 4",
+    "file": "audio/2026-10-18-wedding/10.m4a",
+    "kind": "song",
+    "duration": 775.5,
+    "bytes": 9652141
+   },
+   {
+    "n": 11,
+    "name": "Third Dance",
+    "file": "audio/2026-10-18-wedding/11.m4a",
+    "kind": "song",
+    "duration": 1132.8,
+    "bytes": 14015573
+   }
+  ]
+ }
+]

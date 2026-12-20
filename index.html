@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0B0C">
+<meta name="color-scheme" content="dark">
+<title>Weddings</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13M15.5 5.5v13"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M6.5 5.5v13M18 6l-8.5 6 8.5 6z"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M17.5 5.5v13M6 6l8.5 6L6 18z"/></symbol>
+    <symbol id="i-back15" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 3.5v3.7h3.7"/><text x="12" y="15.2" text-anchor="middle" font-size="7.5" stroke="none" fill="currentColor" font-family="inherit">15</text></symbol>
+    <symbol id="i-fwd30" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.5 3.5v3.7h-3.7"/><text x="12" y="15.2" text-anchor="middle" font-size="7.5" stroke="none" fill="currentColor" font-family="inherit">30</text></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M4 7h3.5c4 0 5 10 9 10H20M4 17h3.5c1.6 0 2.7-1.6 3.6-3.5M13 10.5c.9-1.9 2-3.5 3.5-3.5H20M17.5 4.5 20 7l-2.5 2.5M17.5 14.5 20 17l-2.5 2.5"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M5 11V9.5A2.5 2.5 0 0 1 7.5 7H19M16.5 4.5 19 7l-2.5 2.5M19 13v1.5a2.5 2.5 0 0 1-2.5 2.5H5M7.5 19.5 5 17l2.5-2.5"/></symbol>
+    <symbol id="i-repeat1" viewBox="0 0 24 24"><path d="M5 11V9.5A2.5 2.5 0 0 1 7.5 7H19M16.5 4.5 19 7l-2.5 2.5M19 13v1.5a2.5 2.5 0 0 1-2.5 2.5H5M7.5 19.5 5 17l2.5-2.5"/><path d="M11 11.2l1.3-.9v4.2"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 17.5V5.5l10-2v12"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M5.5 9.5 12 16l6.5-6.5"/></symbol>
+    <symbol id="i-speed" viewBox="0 0 24 24"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path d="M12 16l3.5-4.5"/></symbol>
+  </defs>
+</svg>
+
+<main id="app">
+  <section id="library" class="view" aria-label="Weddings">
+    <header class="top"><h1>Weddings</h1></header>
+    <ul id="weddingList" class="list"></ul>
+    <div id="libState" class="state" hidden></div>
+  </section>
+
+  <section id="playlist" class="view" hidden aria-label="Playlist">
+    <header class="top bar">
+      <button class="icon-btn" id="backBtn" aria-label="Back to weddings"><svg><use href="#i-back"/></svg></button>
+    </header>
+    <div class="pl-head">
+      <h2 id="plTitle"></h2>
+      <p id="plDate" class="muted"></p>
+      <p id="plPerformers" class="muted small"></p>
+      <button id="plPlay" class="play-big" aria-label="Play from the start"><svg><use href="#i-play"/></svg></button>
+    </div>
+    <ol id="trackList" class="list tracks"></ol>
+  </section>
+</main>
+
+<div id="mini" class="mini" hidden>
+  <div class="mini-progress"><div id="miniFill"></div></div>
+  <button id="miniOpen" class="mini-info" aria-label="Open now playing">
+    <svg class="mini-kind"><use id="miniKind" href="#i-note"/></svg>
+    <span class="mini-text"><span id="miniTitle" class="one-line"></span><span id="miniSub" class="one-line muted small"></span></span>
+  </button>
+  <button id="miniPlay" class="icon-btn accent" aria-label="Play"><svg><use href="#i-play"/></svg></button>
+</div>
+
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Now playing">
+  <header class="top bar">
+    <button class="icon-btn" id="sheetClose" aria-label="Close now playing"><svg><use href="#i-down"/></svg></button>
+    <span id="npCount" class="muted small"></span>
+    <span class="icon-btn-space"></span>
+  </header>
+  <div class="np-art"><svg><use id="npKind" href="#i-note"/></svg></div>
+  <div class="np-meta">
+    <h2 id="npTitle"></h2>
+    <p id="npSub" class="muted"></p>
+  </div>
+  <div class="np-controls">
+    <div id="seek" class="seek" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
+      <div class="seek-track"><div id="seekFill" class="seek-fill"></div><div id="seekThumb" class="seek-thumb"></div></div>
+    </div>
+    <div class="times"><span id="tCur">0:00</span><span id="tRem">-0:00</span></div>
+    <div class="row main-row">
+      <button id="b15" class="icon-btn" aria-label="Back 15 seconds"><svg><use href="#i-back15"/></svg></button>
+      <button id="bPrev" class="icon-btn" aria-label="Previous track"><svg><use href="#i-prev"/></svg></button>
+      <button id="bPlay" class="play-big" aria-label="Play"><svg><use href="#i-play"/></svg></button>
+      <button id="bNext" class="icon-btn" aria-label="Next track"><svg><use href="#i-next"/></svg></button>
+      <button id="f30" class="icon-btn" aria-label="Forward 30 seconds"><svg><use href="#i-fwd30"/></svg></button>
+    </div>
+    <div class="row sub-row">
+      <button id="bSpeed" class="text-btn" aria-label="Playback speed">1x</button>
+      <button id="bShuffle" class="icon-btn" aria-label="Shuffle" aria-pressed="false"><svg><use href="#i-shuffle"/></svg></button>
+      <button id="bRepeat" class="icon-btn" aria-label="Repeat off" aria-pressed="false"><svg><use id="repeatIcon" href="#i-repeat"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<audio id="audio" preload="none"></audio>
+<script src="app.js"></script>
+</body>
+</html>
