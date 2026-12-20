@@ -660,6 +660,164 @@
   ]
  },
  {
+  "id": "2026-11-18-friedman",
+  "title": "Friedman Wedding",
+  "date": "2026-11-18",
+  "performers": [
+   "Bentzy Weberman",
+   "Motty Rosenfeld",
+   "Eli Shprei",
+   "Zimra Choir",
+   "Zevi Krishevsky Production"
+  ],
+  "tracks": [
+   {
+    "n": 5,
+    "name": "Chuppah 1 (Eli Shprei, Bentzy Weberman & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/05.m4a",
+    "kind": "song",
+    "duration": 794.5,
+    "bytes": 9751956
+   },
+   {
+    "n": 6,
+    "name": "Chuppah 2 (Eli Shprei, Bentzy Weberman & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/06.m4a",
+    "kind": "song",
+    "duration": 503.2,
+    "bytes": 6178340
+   },
+   {
+    "n": 7,
+    "name": "Chuppah 3",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/07.m4a",
+    "kind": "song",
+    "duration": 57.5,
+    "bytes": 718551
+   },
+   {
+    "n": 8,
+    "name": "Meal 1 (Zimra Choir)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/08.m4a",
+    "kind": "song",
+    "duration": 238.2,
+    "bytes": 2960374
+   },
+   {
+    "n": 9,
+    "name": "Meal 2 (Bentzy Weberman, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/09.m4a",
+    "kind": "song",
+    "duration": 1451.9,
+    "bytes": 17860472
+   },
+   {
+    "n": 10,
+    "name": "Meal 3 (Bentzy Weberman, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/10.m4a",
+    "kind": "song",
+    "duration": 519.4,
+    "bytes": 6428585
+   },
+   {
+    "n": 11,
+    "name": "Meal 4 (Eli Shprei & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/11.m4a",
+    "kind": "song",
+    "duration": 246.4,
+    "bytes": 3030595
+   },
+   {
+    "n": 12,
+    "name": "Meal 5 (Bentzy Weberman & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/12.m4a",
+    "kind": "song",
+    "duration": 744.1,
+    "bytes": 9177514
+   },
+   {
+    "n": 13,
+    "name": "Pre Dance (Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/13.m4a",
+    "kind": "song",
+    "duration": 628.6,
+    "bytes": 7766356
+   },
+   {
+    "n": 15,
+    "name": "First Dance 1 (Bentzy Weberman, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/15.m4a",
+    "kind": "song",
+    "duration": 1381.9,
+    "bytes": 17139138
+   },
+   {
+    "n": 16,
+    "name": "First Dance 2 (Eli Shprei, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/16.m4a",
+    "kind": "song",
+    "duration": 1068.0,
+    "bytes": 13257990
+   },
+   {
+    "n": 17,
+    "name": "First Dance 3 (Eli Shprei, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/17.m4a",
+    "kind": "song",
+    "duration": 1030.0,
+    "bytes": 12770460
+   },
+   {
+    "n": 18,
+    "name": "Second Dance 1 (Bentzy Weberman, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/18.m4a",
+    "kind": "song",
+    "duration": 680.5,
+    "bytes": 8412874
+   },
+   {
+    "n": 19,
+    "name": "Second Dance 2 (Bentzy Weberman, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/19.m4a",
+    "kind": "song",
+    "duration": 935.1,
+    "bytes": 11574042
+   },
+   {
+    "n": 20,
+    "name": "Second Dance 3 (Bentzy Weberman, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/20.m4a",
+    "kind": "song",
+    "duration": 646.5,
+    "bytes": 7993285
+   },
+   {
+    "n": 21,
+    "name": "Kumzitz (Bentzy Weberman, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/21.m4a",
+    "kind": "song",
+    "duration": 449.5,
+    "bytes": 5526196
+   },
+   {
+    "n": 22,
+    "name": "Third Dance 1 (Bentzy Weberman, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/22.m4a",
+    "kind": "song",
+    "duration": 645.1,
+    "bytes": 7999488
+   },
+   {
+    "n": 23,
+    "name": "Third Dance 2 (Bentzy Weberman, Motty Rosenfeld & Zimra)",
+    "file": "/wedding-audio-2/audio/2026-11-18-friedman/23.m4a",
+    "kind": "song",
+    "duration": 345.3,
+    "bytes": 4255566
+   }
+  ]
+ },
+ {
   "id": "2026-11-10-hoffman",
   "title": "Hoffman Wedding",
   "date": "2026-11-10",
@@ -1096,6 +1254,261 @@
     "kind": "song",
     "duration": 1199.1,
     "bytes": 14899914
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-schwartz",
+  "title": "Wedding",
+  "date": "2026-11-09",
+  "performers": [
+   "Kalmy Schwartz",
+   "Yoily Schwartz",
+   "Avrumy Berko Production"
+  ],
+  "tracks": [
+   {
+    "n": 1,
+    "name": "Chuppah 1",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/01.m4a",
+    "kind": "song",
+    "duration": 1456.1,
+    "bytes": 17957493
+   },
+   {
+    "n": 2,
+    "name": "Chuppah 2",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/02.m4a",
+    "kind": "song",
+    "duration": 341.4,
+    "bytes": 4267485
+   },
+   {
+    "n": 3,
+    "name": "Meal 1",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/03.m4a",
+    "kind": "song",
+    "duration": 763.9,
+    "bytes": 9445840
+   },
+   {
+    "n": 4,
+    "name": "Meal 2",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/04.m4a",
+    "kind": "song",
+    "duration": 350.7,
+    "bytes": 4319418
+   },
+   {
+    "n": 5,
+    "name": "Meal 3",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/05.m4a",
+    "kind": "song",
+    "duration": 475.9,
+    "bytes": 5877927
+   },
+   {
+    "n": 6,
+    "name": "Pre Dancing",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/06.m4a",
+    "kind": "song",
+    "duration": 172.5,
+    "bytes": 2222393
+   },
+   {
+    "n": 7,
+    "name": "Dancing 1",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/07.m4a",
+    "kind": "song",
+    "duration": 919.2,
+    "bytes": 11550521
+   },
+   {
+    "n": 8,
+    "name": "Dancing 2",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/08.m4a",
+    "kind": "song",
+    "duration": 1080.7,
+    "bytes": 13547867
+   },
+   {
+    "n": 9,
+    "name": "Hora 1",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/09.m4a",
+    "kind": "song",
+    "duration": 756.6,
+    "bytes": 9438242
+   },
+   {
+    "n": 10,
+    "name": "Hora 2",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/10.m4a",
+    "kind": "song",
+    "duration": 654.8,
+    "bytes": 8170278
+   },
+   {
+    "n": 11,
+    "name": "Hora 3",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/11.m4a",
+    "kind": "song",
+    "duration": 353.3,
+    "bytes": 4430883
+   },
+   {
+    "n": 12,
+    "name": "Hora 4",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/12.m4a",
+    "kind": "song",
+    "duration": 842.0,
+    "bytes": 10599664
+   },
+   {
+    "n": 13,
+    "name": "Hora 5",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/13.m4a",
+    "kind": "song",
+    "duration": 87.2,
+    "bytes": 1086067
+   },
+   {
+    "n": 14,
+    "name": "Hora 6",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/14.m4a",
+    "kind": "song",
+    "duration": 412.3,
+    "bytes": 5156777
+   },
+   {
+    "n": 15,
+    "name": "Hora 7",
+    "file": "/wedding-audio-2/audio/2026-11-09-schwartz/15.m4a",
+    "kind": "song",
+    "duration": 342.5,
+    "bytes": 4361396
+   }
+  ]
+ },
+ {
+  "id": "2026-11-09-berko",
+  "title": "Wedding",
+  "date": "2026-11-09",
+  "performers": [
+   "Shea Berko",
+   "Yossi Shtendig Production"
+  ],
+  "tracks": [
+   {
+    "n": 1,
+    "name": "Chuppa 1",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/01.m4a",
+    "kind": "song",
+    "duration": 517.9,
+    "bytes": 6346984
+   },
+   {
+    "n": 2,
+    "name": "Chuppa 2",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/02.m4a",
+    "kind": "song",
+    "duration": 323.4,
+    "bytes": 3966280
+   },
+   {
+    "n": 3,
+    "name": "Meal 1",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/03.m4a",
+    "kind": "song",
+    "duration": 959.0,
+    "bytes": 11852279
+   },
+   {
+    "n": 4,
+    "name": "Meal 2",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/04.m4a",
+    "kind": "song",
+    "duration": 651.1,
+    "bytes": 8097481
+   },
+   {
+    "n": 5,
+    "name": "Meal 3",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/05.m4a",
+    "kind": "song",
+    "duration": 898.6,
+    "bytes": 11131856
+   },
+   {
+    "n": 6,
+    "name": "Meal 4",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/06.m4a",
+    "kind": "song",
+    "duration": 577.2,
+    "bytes": 7156553
+   },
+   {
+    "n": 7,
+    "name": "Meal 5",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/07.m4a",
+    "kind": "song",
+    "duration": 629.5,
+    "bytes": 7874535
+   },
+   {
+    "n": 8,
+    "name": "First Dance 1",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/08.m4a",
+    "kind": "song",
+    "duration": 1027.6,
+    "bytes": 12923960
+   },
+   {
+    "n": 9,
+    "name": "First Dance 2",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/09.m4a",
+    "kind": "song",
+    "duration": 1140.6,
+    "bytes": 14344407
+   },
+   {
+    "n": 10,
+    "name": "Second Dance 1",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/10.m4a",
+    "kind": "song",
+    "duration": 648.7,
+    "bytes": 8058644
+   },
+   {
+    "n": 11,
+    "name": "Second Dance 2",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/11.m4a",
+    "kind": "song",
+    "duration": 974.9,
+    "bytes": 12131282
+   },
+   {
+    "n": 12,
+    "name": "Second Dance 3",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/12.m4a",
+    "kind": "song",
+    "duration": 665.1,
+    "bytes": 8282364
+   },
+   {
+    "n": 13,
+    "name": "Kumzitz",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/13.m4a",
+    "kind": "song",
+    "duration": 441.6,
+    "bytes": 5461760
+   },
+   {
+    "n": 14,
+    "name": "Third Dance",
+    "file": "/wedding-audio-2/audio/2026-11-09-berko/14.m4a",
+    "kind": "song",
+    "duration": 1016.9,
+    "bytes": 12686005
    }
   ]
  },
