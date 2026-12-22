@@ -24,6 +24,7 @@ jobs:
           set -euo pipefail
           if [[ -z "$BASE" || "$BASE" =~ ^0+$ ]]; then BASE=$(git rev-parse --verify HEAD^ 2>/dev/null || git rev-parse HEAD); fi
           git diff --check "$BASE" HEAD
+          python3 .github/quality/review.py "$BASE"
           echo "QUALITY_BASE=$BASE" >> "$GITHUB_ENV"
           ruby -ryaml -e 'ARGV.each { |p| doc=YAML.load_file(p, aliases: true); abort("Missing jobs in #{p}") unless doc.is_a?(Hash) && doc["jobs"].is_a?(Hash) }' .github/workflows/*.y*ml
       - uses: actions/setup-node@v4
@@ -87,6 +88,16 @@ jobs:
                 const dimensions = await page.evaluate(() => ({width: innerWidth, scroll: document.documentElement.scrollWidth, height: document.body.getBoundingClientRect().height}));
                 assert.ok(dimensions.height > 0, 'Empty page');
                 assert.ok(dimensions.scroll <= dimensions.width + 2, 'Horizontal overflow at ' + width);
+                const first = page.locator('#weddingList button').first();
+                await first.waitFor({ state: 'visible' });
+                const title = await first.locator('.w-title').innerText();
+                if (phone) await first.tap(); else await first.click();
+                await page.locator('#playlist').waitFor({state:'visible'});
+                assert.equal(await page.locator('#plTitle').textContent(), title);
+                assert.ok(await page.locator('#trackList li').count() > 0);
+                await page.locator('#backBtn').click();
+                await page.locator('#library').waitFor({state:'visible'});
+                assert.ok(await page.locator('#playlist').isHidden());
                 assert.deepEqual(errors, [], 'Uncaught page errors at ' + width + ': ' + errors.join(', '));
                 console.log('Rendered', width, dimensions);
                 await page.close();
