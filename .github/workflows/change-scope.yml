@@ -1,0 +1,150 @@
+name: Change scope
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, edited, ready_for_review]
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      number:
+        description: Open pull request number to recheck
+        required: true
+        type: string
+
+# Trusted base workflow. Never check out, import or execute pull request code.
+permissions:
+  pull-requests: read
+  statuses: write
+
+jobs:
+  scope:
+    name: Review change scope
+    if: >-
+      github.event_name != 'issue_comment' ||
+      (github.event.issue.pull_request && github.event.comment.body == '/recheck-scope')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: review-scope-${{ github.event.pull_request.number || github.event.issue.number || inputs.number }}
+      cancel-in-progress: false
+    steps:
+      - name: Check scope and current approvals
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.pull_request.number || github.event.issue.number || inputs.number }}
+        run: |
+          python3 -I - <<'PY'
+          import json, os, re, subprocess
+          from urllib.parse import quote
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          root = f"repos/{repo}"
+          number = int(os.environ["NUMBER"])
+          url = f"{root}/pulls/{number}"
+          run = f"{os.environ['GITHUB_SERVER_URL']}/{repo}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
+
+          def api(path, *args):
+              return json.loads(subprocess.check_output(["gh", "api", path, *args]))
+
+          def pages(path):
+              return [item for page in api(path + "?per_page=100", "--paginate", "--slurp") for item in page]
+
+          pr = api(url)
+          if pr["state"] != "open":
+              raise SystemExit(0)
+          sha = pr["head"]["sha"]
+          if not re.fullmatch("[0-9a-f]{40}", sha):
+              raise SystemExit("Missing pull request revision")
+
+          def publish(state, message):
+              api(f"{root}/statuses/{sha}", "-f", "context=Change scope", "-f", f"state={state}",
+                  "-f", f"description={message}", "-f", f"target_url={run}")
+              print(message)
+
+          # Include nested manifests, lockfiles, CI, deployment and access policy.
+          dependency = re.compile(
+              r"^(?:package(?:-lock)?\.json|npm-shrinkwrap\.json|yarn\.lock|pnpm-(?:lock|workspace)\.ya?ml|bun\.lockb?|"
+              r"deno\.(?:jsonc?|lock)|requirements[^/]*\.(?:txt|in)|constraints[^/]*\.txt|pyproject\.toml|setup\.(?:py|cfg)|"
+              r"pipfile(?:\.lock)?|poetry\.lock|uv\.lock|pdm\.lock|go\.(?:mod|sum|work)|cargo\.(?:toml|lock)|"
+              r"gemfile(?:\.lock)?|composer\.(?:json|lock)|pom\.xml|.*\.gradle(?:\.kts)?|gradle.*\.(?:properties|lockfile)|"
+              r".*versions\.toml|pubspec\.(?:yaml|lock)|podfile(?:\.lock)?|package\.(?:swift|resolved)|project\.pbxproj|"
+              r".*\.(?:csproj|fsproj|vbproj)|directory\.packages\.props|packages\.(?:config|lock\.json)|nuget\.config|"
+              r"global\.json|\.npmrc|\.yarnrc(?:\.yml)?|\.gitmodules|.*\.lock)$")
+          protected = re.compile(
+              r"(?:^|/)(?:\.github/(?:workflows|actions|quality)/|\.github/(?:dependabot|copilot-instructions)\.|"
+              r"codeowners$|agents\.md$|security\.md$|\.clean-check\.json$|dockerfile(?:\.|$)|(?:docker-)?compose[.-]|"
+              r"\.dockerignore$|\.circleci/|jenkinsfile$|\.gitlab-ci\.yml$|wrangler(?:[.-]|$)|cloudbuild\.|"
+              r"(?:firebase|vercel)\.json$|netlify\.toml$|fly\.toml$|render\.ya?ml$|procfile$|supabase/config\.toml$|"
+              r"(?:deploy(?:ment)?s?|release|publish|auto-merge|clean-check|infra(?:structure)?|terraform|k8s|helm|"
+              r"security|auth(?:entication|orization)?|permissions?|access[-_]control|polic(?:y|ies)|rulesets?|rbac|rls)(?:[._/-]|$))"
+              r"|\.(?:tf|tfvars|rules)$|(?:^|/)[^/]+[-_.](?:deploy|release|security|permissions|policy|auth)[._/-]")
+          sql_policy = re.compile(r"^[+-].*\b(?:policy|row\s+level\s+security|grant|revoke|security\s+definer)\b", re.I | re.M)
+
+          def sensitive(file):
+              for field in ("filename", "previous_filename"):
+                  path = file.get(field, "").lower()
+                  if dependency.fullmatch(path.split("/")[-1]) or protected.search(path):
+                      return True
+                  if path.endswith(".sql") and (not file.get("patch") or sql_policy.search(file["patch"])):
+                      return True
+              return False
+
+          def approved():
+              latest = {}
+              for review in pages(url + "/reviews"):
+                  user = review.get("user")
+                  if not user or user["type"] != "User" or user["id"] == pr["user"]["id"]:
+                      continue
+                  if review["state"] in {"APPROVED", "CHANGES_REQUESTED", "DISMISSED"}:
+                      latest[user["login"]] = review
+              accepted = False
+              for login, review in latest.items():
+                  if review["state"] == "DISMISSED":
+                      continue
+                  access = api(f"{root}/collaborators/{quote(login, safe='')}/permission")
+                  if access["permission"] not in {"write", "maintain", "admin"}:
+                      continue
+                  if review["state"] == "CHANGES_REQUESTED":
+                      return False
+                  if review.get("commit_id") == sha and review["state"] == "APPROVED":
+                      accepted = True
+              return accepted
+
+          def decide():
+              files = pages(url + "/files")
+              if not files or len(files) != pr["changed_files"]:
+                  return "failure", "Incomplete file list. Split the change or rerun the check."
+              # Detect separate cleanup commits mixed with features or fixes.
+              # Reviewers still decide whether other edits are relevant to the task.
+              mixed = False
+              if pr["commits"] > 1:
+                  commits = pages(url + "/commits")
+                  if len(commits) != pr["commits"]:
+                      return "failure", "Incomplete commit list. Split the change or rerun the check."
+                  subjects = [c["commit"]["message"].lower().strip() for c in commits if len(c["parents"]) < 2]
+                  cleanup = any(re.match(r"(?:chore\(.+?\):\s*)?(?:refactor|clean[ -]?up|reformat)\b", s) for s in subjects)
+                  work = any(re.match(r"(?:feat(?:ure)?|fix|bugfix|hotfix|add|implement|repair)\b", s) for s in subjects)
+                  mixed = cleanup and work
+              if mixed or any(sensitive(f) for f in files):
+                  if not approved():
+                      return "failure", "Split unrelated cleanup. Sensitive or mixed changes need review on this exact commit."
+                  return "success", "An independent reviewer with write access approved this revision."
+              return "success", "No sensitive files or separate cleanup mixed with feature or fix commits."
+
+          publish("pending", "Checking the pull request and current approvals.")
+          try:
+              state, message = decide()
+              current = api(url)
+              if current["head"]["sha"] != sha or current["base"]["sha"] != pr["base"]["sha"]:
+                  state, message = "failure", "Pull request changed during review. Recheck the current revision."
+          except Exception:
+              publish("error", "Could not verify the complete change or review. Re-run this check.")
+              raise
+          publish(state, message)
+          if state != "success":
+              print("::warning::Separate unrelated cleanup. After review, comment /recheck-scope or rerun this workflow.")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              print(message, file=summary)
+              if state != "success":
+                  print("\nGet an independent approval on this commit, then comment `/recheck-scope` or rerun this workflow.", file=summary)
+          PY
