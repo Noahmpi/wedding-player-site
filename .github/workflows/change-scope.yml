@@ -90,6 +90,11 @@ jobs:
           sql_policy = re.compile(r"^[+-].*\b(?:policy|row\s+level\s+security|grant|revoke|security\s+definer)\b", re.I | re.M)
 
           def sensitive(file):
+              # Only new lines in the BreezeCo release log. The AI still reviews every file.
+              if (repo == "Mpi-plumbing/breezeco-app" and file.get("filename") == "live/DEPLOY_LOG.md"
+                      and file.get("status") == "modified" and not file.get("previous_filename")
+                      and file.get("additions", 0) > 0 and file.get("deletions") == 0):
+                  return False
               for field in ("filename", "previous_filename"):
                   path = (file.get(field) or "").lower()
                   if dependency.fullmatch(path.split("/")[-1]) or protected.search(path):
@@ -97,6 +102,18 @@ jobs:
                   if path.endswith(".sql") and (not file.get("patch") or sql_policy.search(file["patch"])):
                       return True
               return False
+
+          def matches_base(lines, base):
+              # Retargeting can change the diff without changing the head commit.
+              targets = [line for line in lines if line.startswith("Base: ")]
+              return targets == [f"Base: {base['ref']} {base['sha']}"]
+
+          def test_review_target():
+              evidence = ["Base: main " + "a" * 40]
+              assert matches_base(evidence, {"ref": "main", "sha": "a" * 40})
+              assert not matches_base(evidence, {"ref": "release", "sha": "a" * 40})
+              assert not matches_base(evidence, {"ref": "main", "sha": "b" * 40})
+              assert not matches_base([], {"ref": "main", "sha": "a" * 40})
 
           def review():
               # Only the connected reviewer account via the GitHub App, on this PR and revision.
@@ -109,11 +126,13 @@ jobs:
                   if not lines or not lines[0].startswith("AI review "):
                       continue
                   app = item.get("performed_via_github_app") or {}
-                  print("Review publisher:", app.get("slug"), app.get("id"))
                   if app.get("id") != 1144995 or app.get("slug") != "chatgpt-codex-connector":
                       continue
                   target = f"{repo}#{number} {sha}"
                   if lines[0] not in (f"AI review PASS {target}", f"AI review BLOCK {target}"):
+                      continue
+                  if not matches_base(lines[1:], pr["base"]):
+                      decision = None
                       continue
                   complete = all(any(line.startswith(label) and line[len(label):].strip() for line in lines[1:])
                                  for label in ("Change: ", "Reason: ", "Checks: ", "Risk: "))
@@ -139,6 +158,8 @@ jobs:
               if not files or len(files) != pr["changed_files"]:
                   return "failure", "Incomplete file list. Split the change or rerun the check."
               count = sum(sensitive(f) for f in files)
+              if not pr["commits"]:
+                  return "failure", "Missing commit metadata."
               if pr["commits"] > 1:
                   commits = pages(url + "/commits")
                   if len(commits) != pr["commits"]:
@@ -152,7 +173,7 @@ jobs:
                   return "failure", "An unresolved request for changes is still open."
               decision = review()
               if decision is None:
-                  return "pending", "Waiting for a verified AI review of this exact commit."
+                  return "pending", "Waiting for AI review of this commit and target branch revision."
               passed, comment = decision
               with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
                   print(f"[Review and evidence](https://github.com/{repo}/pull/{number}#issuecomment-{comment})", file=summary)
@@ -162,9 +183,11 @@ jobs:
 
           publish("pending", "Verifying change scope and AI review.")
           try:
+              test_review_target()
               state, message = decide()
               current = api(url)
-              if current["head"]["sha"] != sha or current["base"]["sha"] != pr["base"]["sha"]:
+              if (current["state"] != "open" or current.get("draft") or current["head"]["sha"] != sha or
+                      any(current["base"][key] != pr["base"][key] for key in ("ref", "sha"))):
                   state, message = "failure", "The PR changed during review. Recheck the current revision."
           except Exception:
               publish("error", "Could not verify the complete change or review. Re-run this check.")
